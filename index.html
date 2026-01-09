@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorrir Clean - Clínica Odontológica Especializada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="scripts/carrossel.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-navy { background-color: #001f3f; }
+        .text-navy { color: #001f3f; }
+        .border-navy { border-color: #001f3f; }
+        .bg-blue-accent { background-color: #0074D9; }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header / Navbar -->
+    <header class="fixed w-full z-50 bg-white backdrop-blur-md border-b border-gray-100">
+        <div class="container mx-auto px-6 py-2 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img class="w-[150px] lg:w-[170px]" src="images/favicon.png">
+            </div>
+            
+            <nav class="hidden md:flex space-x-8 font-semibold">
+                <a href="#inicio" class="hover:text-blue-600 transition">Início</a>
+                <a href="#servicos" class="hover:text-blue-600 transition">Serviços</a>
+                <a href="#contato" class="hover:text-blue-600 transition">Contato</a>
+            </nav>
+
+            <a href="https://wa.me/55359999999?text=Oi,%20quero%20agendar%20uma%20consulta%20na%20Sorrir%20Clean!" target="_blank" class="bg-navy text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition flex items-center gap-2">
+                <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                Agendar Consulta
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-32 pb-20 lg:pt-48 lg:pb-32 bg-gradient-to-br from-white via-blue-100 to-white">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center">
+            <div class="lg:w-1/2 mb-12 lg:mb-0">
+                <h1 class="text-4xl lg:text-6xl font-bold text-navy leading-tight mb-6">
+                    Redescubra a confiança de um <span class="text-blue-600 underline">sorriso perfeito</span>.
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                    A Sorrir Clean combina tecnologia de ponta e estética avançada para cuidar da sua saúde bucal e autoestima. De aparelhos a harmonização facial.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#servicos" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-navy transition-all shadow-lg text-center">
+                        Ver Todos os Serviços
+                    </a>
+                    <div class="flex items-center gap-3 px-4 py-2 bg-white rounded-lg border border-gray-200">
+                        <i data-lucide="award" class="text-yellow-500"></i>
+                        <span class="text-sm font-semibold">Referência em Estética Facial</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carrossel -->
+            <div 
+                id="carrossel" 
+                class="relative flex items-center justify-center 
+                border-4 border-white rounded-2xl shadow-2xl
+                w-[100%] lg:w-1/2 aspect-[4/5]
+                object-cover overflow-hidden bg-black"
+            >
+                <div 
+                    id="bg1" 
+                    class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out scale-100"
+                    style="background-image: url('images/carrossel/interior.png'); background-blend-mode: multiply; opacity: 1;"
+                ></div>
+                <div 
+                    id="bg2" 
+                    class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out scale-100"
+                    style="background-image: url('images/carrossel/interior.png'); background-blend-mode: multiply; opacity: 0;"
+                ></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-12 bg-navy text-white">
+        <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="text-3xl font-bold">+5000</p>
+                <p class="text-blue-300 text-sm">Pacientes Felizes</p>
+            </div>
+            <div>
+                <p class="text-3xl font-bold">10+</p>
+                <p class="text-blue-300 text-sm">Anos de Experiência</p>
+            </div>
+            <div>
+                <p class="text-3xl font-bold">100%</p>
+                <p class="text-blue-300 text-sm">Segurança Clínica</p>
+            </div>
+            <div>
+                <p class="text-3xl font-bold">24h</p>
+                <p class="text-blue-300 text-sm">Suporte Pós-Procedimento</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="py-24">
+        <div class="container mx-auto px-6 text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">Especialidades da Sorrir Clean</h2>
+            <p class="text-gray-500 max-w-2xl mx-auto">Oferecemos uma gama completa de tratamentos odontológicos e estéticos com o que há de mais moderno no mercado.</p>
+        </div>
+
+        <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
+            <!-- Botox e Preenchimento -->
+            <div class="p-5 md:gap-8 border border-gray-100 rounded-2xl shadow-sm hover:shadow-xl transition-all group bg-white">
+                <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
+                    <i data-lucide="smile-plus" class="text-blue-600 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-navy">Botox e Preenchimento</h3>
+                <p class="text-gray-600 leading-relaxed">Suavize linhas de expressão e realce seus traços naturais com segurança e naturalidade.</p>
+            </div>
+
+            <!-- Harmonização -->
+            <div class="p-5 md:gap-8 border border-gray-100 rounded-2xl shadow-sm hover:shadow-xl transition-all group bg-white">
+                <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
+                    <i data-lucide="shapes" class="text-blue-600 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-navy">Harmonização Facial</h3>
+                <p class="text-gray-600 leading-relaxed">Equilíbrio estético funcional para o seu rosto, integrando sorriso e face de forma harmônica.</p>
+            </div>
+
+            <!-- Endodontia -->
+            <div class="p-5 md:gap-8 border border-gray-100 rounded-2xl shadow-sm hover:shadow-xl transition-all group bg-white">
+                <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
+                    <i data-lucide="activity" class="text-blue-600 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-navy">Endodontia (Canal)</h3>
+                <p class="text-gray-600 leading-relaxed">Tratamentos indolores para preservar a saúde interna dos seus dentes com alta tecnologia.</p>
+            </div>
+
+            <!-- Clareamento -->
+            <div class="p-5 md:gap-8 border border-gray-100 rounded-2xl shadow-sm hover:shadow-xl transition-all group bg-white">
+                <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
+                    <i data-lucide="sun" class="text-blue-600 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-navy">Clareamento Laser</h3>
+                <p class="text-gray-600 leading-relaxed">Dentes brancos e radiantes em poucas sessões, garantindo um brilho renovado ao seu sorriso.</p>
+            </div>
+
+            <!-- Aparelhos -->
+            <div class="p-5 md:gap-8 border border-gray-100 rounded-2xl shadow-sm hover:shadow-xl transition-all group bg-white">
+                <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
+                    <i data-lucide="layers" class="text-blue-600 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-navy">Aparelhos e Alinhadores</h3>
+                <p class="text-gray-600 leading-relaxed">Ortodontia moderna, desde aparelhos convencionais até alinhadores invisíveis e estéticos.</p>
+            </div>
+
+            <!-- Check-up -->
+            <div class="p-5 md:gap-8 border border-gray-100 rounded-2xl shadow-sm hover:shadow-xl transition-all group bg-white">
+                <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
+                    <i data-lucide="shield-check" class="text-blue-600 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-navy">Limpeza e Prevenção</h3>
+                <p class="text-gray-600 leading-relaxed">Cuidado preventivo para garantir que sua saúde bucal esteja sempre em dia, evitando problemas futuros.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="bg-gray-100 py-16 lg:py-24">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2">
+                <div class="grid grid-cols-2 gap-2 lg:gap-4">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=400&auto=format&fit=crop" class="rounded-lg shadow-lg" alt="Equipe Médica">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=400&auto=format&fit=crop" class="rounded-lg shadow-lg mt-8" alt="Sorriso">
+                </div>
+            </div>
+            <div class="md:w-1/2">
+                <h4 class="text-blue-600 font-bold tracking-widest uppercase mb-2">Por que a Sorrir Clean?</h4>
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-6">Excelência Clínica para sua Família</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Nossa missão é proporcionar um atendimento humanizado, onde o paciente se sente acolhido desde a recepção até o término do procedimento. Acreditamos que um sorriso saudável é a porta de entrada para uma vida melhor.
+                </p>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="check-circle-2" class="text-blue-600"></i>
+                        <span class="font-medium">Materiais de alta performance e biocompatíveis.</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="check-circle-2" class="text-blue-600"></i>
+                        <span class="font-medium">Biossegurança rigorosa e ambientes esterilizados.</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="check-circle-2" class="text-blue-600"></i>
+                        <span class="font-medium">Equipe multidisciplinar e especializada.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section id="contato" class="py-16 lg:py-24 bg-white space-y-6">
+        <div class="container mx-auto px-6">
+            <div class="bg-navy rounded-3xl p-8 md:p-16 flex flex-col md:flex-row items-center justify-between shadow-2xl overflow-hidden relative">
+                <div class="z-10 text-center md:text-left mb-8 md:mb-0">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 italic">Pronto para transformar seu sorriso?</h2>
+                    <p class="text-blue-200 text-lg">Agende uma avaliação hoje mesmo com nossos especialistas.</p>
+                </div>
+                <div class="z-10 flex flex-col gap-4">
+                    <button class="bg-white text-navy px-10 py-4 rounded-xl font-bold text-lg hover:bg-blue-50 transition shadow-lg flex items-center justify-center gap-3">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                        (11) 99999-9999
+                    </button>
+                    <p class="text-white text-sm text-center">Atendimento de Segunda a Sábado</p>
+                </div>
+                <!-- Decorative Circle -->
+                <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-blue-600 rounded-full opacity-20"></div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-navy rounded-3xl lg:px-8 lg:py-14 py-8 overflow-hidden relative">
+
+                <div class="space-y-4 w-[86%] mx-auto text-white flex flex-col lg:items-center">
+                    <p class="font-bold text-3xl italic">Unidade de Alfenas</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-blue-accent rounded-full flex items-center justify-center">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                        </div>
+                        <span>(35) 99889-9999 / (35) 3293-9999</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-blue-accent rounded-full flex items-center justify-center">
+                            <i data-lucide="map-pin" class="w-5 h-5"></i>
+                        </div>
+                        <span>R. da Saudade, 264 - Vila Betânia, Alfenas - MG</span>
+                    </div>
+                </div>
+
+                <div class="px-3 mt-4">
+                    <div id="localizacao" class="mx-4 w-[100%] h-[450px] mx-auto rounded-2xl overflow-hidden shadow-lg border border-white/10">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3714.2722544105263!2d-45.96017531336997!3d-21.418541235651503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94b5f54e002cdddd%3A0xf60eda8ada57465!2sSorrir%20Clean%20Alfenas!5e0!3m2!1spt-BR!2sbr!4v1767967082871!5m2!1spt-BR!2sbr"
+                            width="100%" height="100%" 
+                            style="border:0;" allowfullscreen="" 
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 pt-20 pb-10 border-t border-gray-200">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center space-x-2 mb-6">
+                    <img src="images/favicon.png" class="w-[160px]">
+                </div>
+                <p class="text-gray-500 text-sm">
+                    Especialistas em odontologia estética e harmonização facial. Seu sorriso é nossa maior prioridade.
+                </p>
+            </div>
+
+            <div>
+                <h5 class="font-bold text-navy mb-6">Nossos Contatos</h5>
+                <ul class="space-y-4 text-gray-500 text-sm">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="map-pin" class="text-blue-600 w-4 h-4 mt-1"></i>
+                        Rua da Saudade, 264 - Vila Betânia, Alfenas - MG
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="mail" class="text-blue-600 w-4 h-4"></i>
+                        contato@sorrirclean.com.br
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="instagram" class="text-blue-600 w-4 h-4"></i>
+                        @sorrirclean_odontologia
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="font-bold text-navy mb-6">Horário de Funcionamento</h5>
+                <ul class="space-y-4 text-gray-500 text-sm">
+                    <li class="flex justify-between border-b border-gray-200 pb-2">
+                        <span>Seg - Sex</span>
+                        <span class="font-bold text-navy">08h - 19h</span>
+                    </li>
+                    <li class="flex justify-between border-b border-gray-200 pb-2">
+                        <span>Sábado</span>
+                        <span class="font-bold text-navy">09h - 13h</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span>Domingo</span>
+                        <span class="text-red-400">Fechado</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-6 pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-gray-400 text-xs">
+                © 2026 Sorrir Clean Clínica Odontológica. Todos os direitos reservados. CRO/SP 123.456
+            </p>
+            <div class="flex space-x-4">
+                <a href="#" class="text-gray-400 hover:text-navy transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                <a href="#" class="text-gray-400 hover:text-navy transition"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Inicializa os ícones do Lucide
+        lucide.createIcons();
+
+        // Efeito simples de scroll suave nos links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
